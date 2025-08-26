@@ -1,0 +1,92 @@
+.card{
+    width: 290px;
+    margin: 30px auto;
+    font-family: 'Jost';
+    position: relative;
+    cursor: pointer;
+    
+}
+.card .bottom .row{
+    display: flex;
+    justify-content: space-between;
+}
+.card .bottom .row .txt1_left{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.card .bottom{
+    padding: 50px 10px 10px 10px;
+    font-style: bold;
+}
+.card .bottom .row .txt1_right{
+    color: #121212;
+    font-size: 20px;
+    font-weight: 600;
+}
+.card .bottom .row .txt1_left{
+    color:#8E8E8E;
+    font-size: 14px;
+    font-weight: 500;    
+}
+.card .bottom .row .txt2_right{
+    color:#4A4949;
+    font-size: 16px;
+    font-weight: 500;    
+}
+.card .bottom .row .txt2_left{
+    color:#AAAAAA;
+    font-size: 16px;
+    font-weight: 500;    
+}
+.card .bottom .row .txt3_right{
+    padding-top: 12px;
+    color:#B600D1;
+    font-size: 16px;
+    font-weight: 500;    
+}
+.card .timer{
+    z-index: 1;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    height: 40px;
+    background-color: #2636D9;
+    color: #FFFFFF;
+    width: max-content;
+    padding-inline: 15px;
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: 500;
+    position: absolute;
+    right: 0;
+    top: -15px;
+}
+.card .top{
+    position: relative;
+}
+/* .card .top .pics .logo{
+    display: flex;
+    justify-content: center;
+} */
+.card .top .pics .logo .icon{
+    position: absolute;
+    right: 105px;
+    top: 165px;
+    border: 8px solid white;
+    border-radius: 50px;
+}
+.card .top .pics .logo .tick{
+    position: absolute;
+    left: 160px;
+    top: 168px;
+     
+}
+.card:hover {
+  box-shadow: 7px 10px 21px rgba(0, 0, 0, 0.403);
+  border-radius: 10px;
+}
+.card .top img {
+  border-radius: 10px;
+}
+
